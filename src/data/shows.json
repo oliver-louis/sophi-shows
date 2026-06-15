@@ -82,5 +82,12 @@
     "link": "https://www.eventbrite.com.au/e/nexus-brisbane-ft-sopik-tickets-1991300964790?aff=oddtdtcreator",
     "image": "https://www.eventbrite.com.au/e/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1186377396%252F554061388433%252F1%252Foriginal.20260608-055454%3Fw%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3D534855c40b499af7821d9e06518d5f1e&w=1880&q=75",
     "description": "On support for Sopik, from 12-1am ;)"
-  }
+  },
+   { "date": "2026-06-20",
+    "venue": "Twostep laneway Party",
+    "city": "Quivr, BNE",
+    "link": "https://soop.fyi/e/two-step-x-quivr-laneway-party",
+    "image": "https://soop.syd1.digitaloceanspaces.com/events/1caaeb92-fc8f-4cd7-9522-bbbfb6287fa1/4e6db1c0-a3ac-4221-9293-23874b024098.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=DO801Q9DJEJMT6YDMUB3%2F20260615%2Fsyd1%2Fs3%2Faws4_request&X-Amz-Date=20260615T082536Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86d50f7237e36d20b8e3cf04580b84a37dc77917575f521fa9f3f89c5e4b9537",
+    "description": "Free community laneway party w limited spots!"
+   }
 ]
