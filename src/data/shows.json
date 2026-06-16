@@ -72,7 +72,7 @@
    { "date": "2026-06-20",
     "venue": "Carl's House",
     "city": "Quivr, BNE",
-    "link": "https://tickets.oztix.com.au/outlet/event/a74a62a7-819c-41bb-b94b-7cddc642e938?utm_source=ig&utm_medium=social&utm_content=link_in_bio&utm_id=97760_v0_s00_e0_tv3",
+    "link": "https://tickets.oztix.com.au/outlet/event/a74a62a7-819c-41bb-b94b-7cddc642e938",
     "image": "https://i.imgur.com/b7Ijbdx.png",
     "description": "B2b action with Noreply for Carl's House launch!"
    },
@@ -87,7 +87,7 @@
     "venue": "Twostep laneway Party",
     "city": "Quivr, BNE",
     "link": "https://soop.fyi/e/two-step-x-quivr-laneway-party",
-    "image": "https://soop.syd1.digitaloceanspaces.com/events/1caaeb92-fc8f-4cd7-9522-bbbfb6287fa1/4e6db1c0-a3ac-4221-9293-23874b024098.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=DO801Q9DJEJMT6YDMUB3%2F20260615%2Fsyd1%2Fs3%2Faws4_request&X-Amz-Date=20260615T082536Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=86d50f7237e36d20b8e3cf04580b84a37dc77917575f521fa9f3f89c5e4b9537",
+    "image": "https://soop.syd1.digitaloceanspaces.com/events/1caaeb92-fc8f-4cd7-9522-bbbfb6287fa1/4e6db1c0-a3ac-4221-9293-23874b024098.png",
     "description": "Free community laneway party w limited spots!"
    }
 ]
